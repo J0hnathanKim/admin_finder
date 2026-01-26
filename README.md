@@ -3,7 +3,7 @@
 This project is a **defensive security auditing tool** that inspects whether
 commonly known sensitive endpoints (e.g. admin or login pages) are exposed on a web service.
 
-It was developed for **educational**, focusing on
+It was developed for **educational purpose**, focusing on
 security awareness, ethical design, and HTTP-based exposure analysis.
 
 ---
